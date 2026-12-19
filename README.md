@@ -4,6 +4,8 @@
 
 🌱 Currently, I'm immersing myself in the world of AI chatbots and app development. 🤖📱🐳
 
+🔎 Right now I'm building **[HauntOps](https://github.com/codzz/HauntOps)**, an open-source, self-hosted incident investigator that shows the evidence for every claim it makes. Feedback and stars are welcome.
+
 💞️ Given my extensive experience in healthcare and finance, I’m always looking to collaborate on projects in these domains. Got something cool? Let's team up! 🤝
 
 
